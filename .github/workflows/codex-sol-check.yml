@@ -1,0 +1,38 @@
+name: Verify GPT-6.2 Sol
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Call GPT-6.2 Sol with Codex
+        id: codex
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          model: gpt-6.2-sol
+          effort: medium
+          permission-profile: ":read-only"
+          prompt: "This is a connectivity check. Reply with exactly SOL_OK. Do not use tools."
+
+      - name: Verify the response
+        env:
+          CODEX_RESULT: ${{ steps.codex.outputs.final-message }}
+        shell: bash
+        run: |
+          if [[ "$CODEX_RESULT" != 'SOL_OK' ]]; then
+            echo 'GPT-6.2 Sol did not return the expected test response.'
+            exit 1
+          fi
+          echo 'GPT-6.2 Sol responded successfully.'
+
