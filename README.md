@@ -3,6 +3,17 @@
 Synthetic test files for the **thesis-template-apply** skill. No real student
 data, no real university template, no school logo or watermark.
 
+## Get the skill
+
+The full skill is on Agensi: [Thesis Template Apply — AI Word Formatting Skill](https://www.agensi.io/skills/thesis-template-apply-template-edition-v2).
+
+It merges a finished thesis into your university Word template, rebuilds the
+table of contents, table list and figure list as real Word fields, numbers
+captions per chapter (圖 3-1, 表 4-2), formats references to APA 7 layout, and
+verifies the result. Windows 10/11 with desktop Word and Python 3.10+.
+
+The three files below are enough to see the output before buying anything.
+
 | File | What it is |
 |---|---|
 | `demo-template.docx` | Tokenized template: 範例大學 / 企業管理系行銷與流通管理碩士班 / 碩士論文. Contains `{{TITLE}}` … `{{BODY}}`. |
