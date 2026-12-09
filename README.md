@@ -5,7 +5,9 @@ data, no real university template, no school logo or watermark.
 
 ## Get the skill
 
-The full skill is on Agensi: [Thesis Template Apply — AI Word Formatting Skill](https://www.agensi.io/skills/thesis-template-apply-template-edition-v2).
+The full skill is on Agensi: [Thesis Template Apply — 論文排版 Word Formatting](https://www.agensi.io/skills/thesis-template-apply-word-formatting).
+
+中文完整教學（論文目錄怎麼做、論文格式設定教學、圖表編號）：https://fricachai.github.io/thesis-word/
 
 It merges a finished thesis into your university Word template, rebuilds the
 table of contents, table list and figure list as real Word fields, numbers
